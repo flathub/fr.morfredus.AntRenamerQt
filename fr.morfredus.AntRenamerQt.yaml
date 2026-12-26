@@ -19,5 +19,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/morfredus/ant-renamer-qt.git
-        tag: v3.5.0
-        commit: 07e980e8df5846924832e0b43b49dece27d96722
+        tag: v3.6.0
+        commit: d5a5bf92ea780a50e9c3bdaab53f97006fa22d93
